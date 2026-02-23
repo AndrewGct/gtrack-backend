@@ -1,0 +1,253 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* ========================= */
+/* TOPO */
+/* ========================= */
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.btn-voltar {
+    padding: 6px 14px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-voltar:hover {
+    background-color: #5a6268;
+}
+
+/* ========================= */
+/* CONTAINER LOGIN  */
+/* ========================= */
+
+.container {
+    margin-top: 100px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 200px;
+}
+
+/* ========================= */
+/* BOTÕES DE AÇÃO */
+/* ========================= */
+
+.acoes {
+    margin: 20px 0 15px 0;
+}
+
+.btn {
+    padding: 8px 15px;
+    margin: 5px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.excluir {
+    background-color: #dc3545;
+}
+
+.adicionar {
+    background-color: #007bff;
+}
+
+.concluir {
+    background-color: #28a745;
+}
+
+/* ========================= */
+/* NAVEGAÇÃO SEMANA (< >) */
+/* ========================= */
+
+.navegacao-semana {
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    margin: 10px auto;
+}
+
+.btn-seta {
+    padding: 6px 18px;
+    font-size: 22px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.btn-seta:hover {
+    background-color: #e6e6e6;
+}
+
+/* ========================= */
+/* AGENDA */
+/* ========================= */
+
+.agenda {
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+    width: 95%;
+    table-layout: fixed;
+    background-color: white;
+}
+
+.agenda th,
+.agenda td {
+    border: 1px solid #ccc;
+    padding: 4px;
+    height: 32px;
+    font-size: 14px;
+}
+
+.agenda th {
+    background-color: #007bff;
+    color: white;
+    pointer-events: none;
+}
+
+/* Primeira coluna (Horário) */
+.agenda th:first-child,
+.agenda td:first-child {
+    width: 70px;
+    background-color: #f0f0f0;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+/* Seleção */
+.selecionada {
+    background-color: #ffd966;
+}
+
+/* Concluída */
+.concluida {
+    background-color: #90ee90;
+    text-decoration: line-through;
+}
+
+/* Drag visual */
+.dragging {
+    opacity: 0.5;
+}
+
+/* Modal criar tarefa */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.modal-botoes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.agenda-celula.tem-tarefa {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+.acoes-tabela {
+    margin: 15px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.selecionada-tarefa {
+    border: 2px solid #007bff;
+}
+
+.acoes-tabela {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+#btnAdicionar {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnConcluir {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnExcluir {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+

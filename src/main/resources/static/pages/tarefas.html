@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>GTrack - Tarefas</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="topo">
+    <h1 class="logo">GTRACK</h1>
+    <!-- Botão de logout -->
+    <button id="btnVoltar" class="btn-voltar">VOLTAR</button>
+</div>
+
+<div class="acoes-tabela">
+    <button id="btnAdicionar">Adicionar</button>
+    <button id="btnConcluir">Concluir</button>
+    <button id="btnExcluir">Excluir</button>
+</div>
+
+<div class="navegacao-semana">
+    <button id="semanaAnterior" class="btn-seta">&lt;</button>
+    <button id="proximaSemana" class="btn-seta">&gt;</button>
+</div>
+
+<table class="agenda">
+    <thead>
+        <tr id="cabecalhoDias">
+            <th>Horário</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+    
+    <!-- MODAL TAREFA -->
+<div id="modalTarefa" class="modal hidden">
+    <div class="modal-content">
+
+        <h2 id="modalTitulo">Nova Tarefa</h2>
+
+        <input type="text" id="tituloTarefa" placeholder="Título da tarefa">
+
+        <div class="modal-botoes">
+            <button id="btnSalvar">Salvar</button>
+            <button id="btnEditar" class="hidden">Editar</button>
+            <button id="btnExcluir" class="hidden">Excluir</button>
+            <button id="btnCancelar">Cancelar</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="../js/utils.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/agenda.js"></script>
+<script src="../js/tarefas.js"></script>
+
+</body>
+</html>
